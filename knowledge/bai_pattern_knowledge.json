@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "description": "Conservative starter records for recognition grounded generation. Expand only after expert and source review.",
+  "records": [
+    {
+      "record_id": "bai_geometric_001",
+      "category": "geometric",
+      "title": "Geometric pattern operational profile",
+      "visual_cues": [
+        "Repeated lines, angular units, rhombi, lattice structures, or border bands",
+        "Strong translational, reflective, or rotational organization"
+      ],
+      "supported_claims": [
+        "The geometric category in this study is an operational visual class defined by dominant repeated geometric organization.",
+        "A geometric prediction does not by itself establish a specific historical meaning or symbolic association."
+      ],
+      "design_operations": [
+        "Preserve the repeat unit and spacing rhythm when simplifying the pattern",
+        "Test border, surface, and modular layout variants without assigning an unsupported meaning"
+      ],
+      "caution_rules": [
+        "Do not infer chronology, origin, or symbolism from geometry alone"
+      ],
+      "sources": [
+        {
+          "source_id": "study_taxonomy",
+          "citation": "Operational Bai furniture pattern taxonomy used in the current study"
+        }
+      ]
+    },
+    {
+      "record_id": "bai_animal_001",
+      "category": "animal",
+      "title": "Animal pattern operational profile",
+      "visual_cues": [
+        "Dominant body contours, heads, wings, tails, limbs, scales, or other animal like parts",
+        "Stylization may reduce exact species cues"
+      ],
+      "supported_claims": [
+        "The animal category denotes a dominant animal like visual form in the operational taxonomy.",
+        "Species identity and symbolic meaning require evidence beyond the category prediction."
+      ],
+      "design_operations": [
+        "Retain the dominant silhouette and directional movement during abstraction",
+        "Avoid naming a species when the visible cues are ambiguous"
+      ],
+      "caution_rules": [
+        "Do not infer mythology, ritual use, or auspicious meaning without a cited record"
+      ],
+      "sources": [
+        {
+          "source_id": "study_taxonomy",
+          "citation": "Operational Bai furniture pattern taxonomy used in the current study"
+        }
+      ]
+    },
+    {
+      "record_id": "bai_antique_object_001",
+      "category": "antique object",
+      "title": "Antique object pattern operational profile",
+      "visual_cues": [
+        "Vessel, implement, furnishing, or other object like outlines",
+        "Object components may be stylized or partly occluded"
+      ],
+      "supported_claims": [
+        "The antique object category groups dominant object like motifs for recognition in this study.",
+        "The category label is not evidence for the age, provenance, or ritual function of the depicted object."
+      ],
+      "design_operations": [
+        "Preserve the most diagnostic outline and internal partition",
+        "Use generic object wording when identification is uncertain"
+      ],
+      "caution_rules": [
+        "Do not assign a named artefact or function without visual and documentary support"
+      ],
+      "sources": [
+        {
+          "source_id": "study_taxonomy",
+          "citation": "Operational Bai furniture pattern taxonomy used in the current study"
+        }
+      ]
+    },
+    {
+      "record_id": "bai_plant_001",
+      "category": "plant",
+      "title": "Plant pattern operational profile",
+      "visual_cues": [
+        "Leaves, petals, stems, tendrils, blossoms, or branching structures",
+        "Botanical parts may form continuous scrolls or isolated units"
+      ],
+      "supported_claims": [
+        "The plant category denotes dominant plant like visual structures in the operational taxonomy.",
+        "The category prediction alone cannot verify botanical species or cultural symbolism."
+      ],
+      "design_operations": [
+        "Preserve branching logic and the relation among stems, leaves, and petals",
+        "Avoid species specific naming when diagnostic features are absent"
+      ],
+      "caution_rules": [
+        "Do not equate a generic floral appearance with a specific symbolic meaning"
+      ],
+      "sources": [
+        {
+          "source_id": "study_taxonomy",
+          "citation": "Operational Bai furniture pattern taxonomy used in the current study"
+        }
+      ]
+    },
+    {
+      "record_id": "bai_character_001",
+      "category": "Chinese character",
+      "title": "Chinese character pattern operational profile",
+      "visual_cues": [
+        "Stroke based structures with character like spatial organization",
+        "Legibility can be reduced by stylization, damage, cropping, or decorative transformation"
+      ],
+      "supported_claims": [
+        "The Chinese character category indicates a dominant character like visual structure in the operational taxonomy.",
+        "An exact reading requires sufficient stroke evidence and should not be inferred from the category label alone."
+      ],
+      "design_operations": [
+        "Preserve stroke balance and negative space when abstracting a clearly legible form",
+        "Request expert verification before presenting an exact reading"
+      ],
+      "caution_rules": [
+        "Do not invent a character, pronunciation, or meaning from an uncertain image"
+      ],
+      "sources": [
+        {
+          "source_id": "study_taxonomy",
+          "citation": "Operational Bai furniture pattern taxonomy used in the current study"
+        }
+      ]
+    },
+    {
+      "record_id": "bai_combined_001",
+      "category": "combined",
+      "title": "Combined pattern operational profile",
+      "visual_cues": [
+        "Two or more motif families occupy meaningful visual roles",
+        "A primary motif may be organized by a secondary border, filler, or framing system"
+      ],
+      "supported_claims": [
+        "The combined category is an operational label for images with substantial evidence from more than one motif family.",
+        "Its internal composition is heterogeneous and should be described through visible component relations."
+      ],
+      "design_operations": [
+        "Preserve hierarchy between the dominant motif and supporting structure",
+        "Use the ranked alternatives to describe plausible component families"
+      ],
+      "caution_rules": [
+        "Do not compress several visible components into one unsupported cultural interpretation"
+      ],
+      "sources": [
+        {
+          "source_id": "study_taxonomy",
+          "citation": "Operational Bai furniture pattern taxonomy used in the current study"
+        }
+      ]
+    }
+  ]
+}
